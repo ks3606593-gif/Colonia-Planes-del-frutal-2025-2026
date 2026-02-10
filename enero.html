@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Enero</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1>Gastos Enero</h1>
+<a href="index.html">⬅ Volver</a>
+
+<table>
+<tr>
+<th>Fecha</th>
+<th>Descripción</th>
+<th>Monto</th>
+<th>Quién pagó</th>
+<th>Comprobante</th>
+</tr>
+
+<tr>
+<td>05/01/2026</td>
+<td>Pintura parque</td>
+<td>Q300</td>
+<td>Juan Pérez</td>
+<td>Foto</td>
+</tr>
+
+<tr>
+<td>10/01/2026</td>
+<td>Limpieza</td>
+<td>Q200</td>
+<td>María López</td>
+<td>Foto</td>
+</tr>
+
+</table>
+
+<h2>Gráfica de gastos</h2>
+<canvas id="graficaEnero"></canvas>
+
+<script>
+new Chart(document.getElementById('graficaEnero'), {
+  type: 'bar',
+  data: {
+    labels: ['Pintura', 'Limpieza'],
+    datasets: [{
+      label: 'Gastos en Q',
+      data: [300, 200]
+    }]
+  }
+});
+</script>
+
+</body>
+</html>
